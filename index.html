@@ -1,417 +1,150 @@
-  <!DOCTYPE html>
-  <html>
-  <head lang="ja">
-    <meta charset="utf-8">
-    <title>ランキング</title>
-    <script type="text/javascript" src="toppage.js"></script>
-    <link rel="stylesheet" href="toppage.css"＞
-    <meta name="description" content="アプリランキング"＞
-    <meta name="keywords" content="アプリ,ランキング,iphone,アンドロイド">
-  </head>
-  <body>
-  <div class="wrap">
-      <div class="header">
-       <h1 class="title">App King</h1>
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StudyBrain - 脳科学ベースの勉強アプリ</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="app-header">
+    <h1>🧠 StudyBrain</h1>
+    <nav class="tabs" role="tablist">
+      <button class="tab active" data-view="home">ホーム</button>
+      <button class="tab" data-view="review">復習</button>
+      <button class="tab" data-view="cards">カード</button>
+      <button class="tab" data-view="timer">タイマー</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== ホーム ===== -->
+    <section id="view-home" class="view active">
+      <div class="stats">
+        <div class="stat"><span class="stat-num" id="stat-due">0</span><span class="stat-label">今日の復習</span></div>
+        <div class="stat"><span class="stat-num" id="stat-reviewed">0</span><span class="stat-label">今日こたえた数</span></div>
+        <div class="stat"><span class="stat-num" id="stat-focus">0</span><span class="stat-label">今日の集中(分)</span></div>
+        <div class="stat"><span class="stat-num" id="stat-streak">0</span><span class="stat-label">連続日数</span></div>
       </div>
-    <div class="main">
-      <div class="menubar">
-        <ul id="menu">
-          <li><a>TOP</a></li>
-          <li><a>ゲーム</a>
-            <ul class="sub">
-              <li><a>シミュレーション</a></li>
-              <li><a>恋愛</a></li>
-              <li><a>RPG</a></li>
-              <li><a>スポーツ</a></li>
-              <li><a>アクション</a></li>
-              <li><a>テーブル</a></li>
-              <li><a>音ゲー</a></li>
-            </ul>
-          </li>
-          <li><a>音楽</a>
-            <ul class="sub">
-              <li><a>音楽ダウンロード</a></li>
-              <li><a></a></li>
-              <li><a></a></li>
-            </ul>
-          </li>
-          <li><a>ビジネス</a>
-            <ul class="sub">
-              <li><a>名刺管理</a></li>
-              <li><a>タスク管理</a></li>
-            </ul>
-          </li>
-          <li><a>美容・健康</a>
-            <ul class="sub">
-              <li><a>ヘアスタイル</a></li>
-              <li><a>ヘルスケア</a></li>
-              <li><a>スキンケア</a></li>
-              <li><a>メイクアップ</a></li>
-              <li><a>ダイエット</a></li>
-            </ul>
-          </li>
-          <li><a>SNS</a>
-            <ul class="sub">
-              <li><a>Facebook</a></li>
-              <li><a>Twitter</a></li>
-              <li><a>Instagram</a></li>
-            </ul>
-          </li>
-          <li><a>教育</a>
-            <ul class="sub">
-              <li><a>小学校の勉強</a></li>
-              <li><a>中高の勉強</a></li>
-              <li><a>英語</a></li>
-            </ul>
-          </li>
-          <li><a>趣味</a>
-            <ul class="sub">
-              <li><a>釣り</a></li>
-              <li><a>プラモデル</a></li>
-              <li><a>映画鑑賞</a></li>
-            </ul>
-          </li>
-          <li><a>スポーツ</a>
-            <ul class="sub">
-              <li><a>アウトドア</a></li>
-              <li><a>サッカー</a></li>
-              <li><a>野球</a></li>
-            </ul>
-          </li>
+
+      <button class="btn primary big" id="home-start-review">復習をはじめる</button>
+
+      <div class="card-box tip">
+        <h2>今日のコツ</h2>
+        <p id="tip-text"></p>
+      </div>
+
+      <div class="card-box">
+        <h2>このアプリのしくみ</h2>
+        <ul class="science">
+          <li><b>間隔反復</b>：忘れかけたころに復習が出てくるので、少ない回数で長く覚えられる。</li>
+          <li><b>想起練習</b>：答えを見る前に自分で思い出す。読み返すより記憶に残る。</li>
+          <li><b>ミックス復習</b>：科目を混ぜて出題すると、見分ける力・応用力が伸びる。</li>
+          <li><b>集中＋休憩</b>：時間を区切って集中し、休憩中は目を閉じてぼーっとすると記憶が整理されやすい。</li>
         </ul>
       </div>
 
-      <div class="search_box">
-        <input type="search" name="search" placeholder="アプリ検索">
-        <input type="submit" value="検索">
-      </div>
-
-      <div class="contents">
-        <div class="contents-item">
-          <div class="label" style="background-color:gold;"><p>1</p></div>
-          <a href="app_page.html">
-          <img src="スクリーンショット 2017-02-10 13.57.24.png">
-        </a>
-        <ul>
-          <li>  <p class="inst">オススメポイント</p></li>
-          <li>  <p class="inst">オススメポイント</p></li>
-          <li>  <p class="inst">オススメポイント</p></li>
-        </ul>
+      <div class="card-box">
+        <h2>データのバックアップ</h2>
+        <p class="muted">データはこのブラウザの中だけに保存されてるよ。たまに書き出しておくと安心。</p>
+        <div class="row">
+          <button class="btn" id="export-btn">書き出す（JSON）</button>
+          <label class="btn">読み込む<input type="file" id="import-file" accept="application/json" hidden></label>
         </div>
-        <div class="contents-item">
-          <div class="label" style="background-color:silver;"><p>2</p></div>
-          <img src="スクリーンショット 2017-02-20 13.03.18.png">
-          <ul>
-            <li>  <p class="inst">オススメポイント</p></li>
-            <li>  <p class="inst">オススメポイント</p></li>
-            <li>  <p class="inst">オススメポイント</p></li>
-          </ul>
+      </div>
+    </section>
+
+    <!-- ===== 復習 ===== -->
+    <section id="view-review" class="view">
+      <div id="review-setup" class="card-box">
+        <h2>復習する科目</h2>
+        <select id="review-deck"></select>
+        <p class="muted">「ぜんぶミックス」は科目をシャッフルして出すよ（インターリービング）。</p>
+        <button class="btn primary big" id="review-start">スタート</button>
+      </div>
+
+      <div id="review-session" class="hidden">
+        <p class="progress" id="review-progress"></p>
+        <div class="flashcard">
+          <p class="deck-tag" id="review-deck-tag"></p>
+          <div class="front" id="review-front"></div>
+          <div class="back hidden" id="review-back"></div>
         </div>
-        <div class="contents-item">
-          <div class="label" style="background-color:#816D46;"><p>3</p></div>
-          <img src="スクリーンショット 2017-02-20 13.08.22.png">
-          <ul>
-            <li>  <p class="inst">オススメポイント</p></li>
-            <li>  <p class="inst">オススメポイント</p></li>
-            <li>  <p class="inst">オススメポイント</p></li>
-          </ul>
+        <p class="muted center" id="review-hint">まず頭の中で答えを思い出してみて！</p>
+        <button class="btn primary big" id="show-answer">答えを見る</button>
+        <div class="rate hidden" id="rate-buttons">
+          <button class="btn rate-again" data-rate="0">もう一度<small></small></button>
+          <button class="btn rate-hard" data-rate="1">むずかしい<small></small></button>
+          <button class="btn rate-good" data-rate="2">できた<small></small></button>
+          <button class="btn rate-easy" data-rate="3">かんたん<small></small></button>
         </div>
-        <div class="contents-item">
-          <img src="スクリーンショット 2017-02-20 13.13.23.png">
-          <ul>
-            <li>  <p class="inst">オススメポイント</p></li>
-            <li>  <p class="inst">オススメポイント</p></li>
-            <li>  <p class="inst">オススメポイント</p></li>
-          </ul>
+      </div>
+
+      <div id="review-done" class="card-box hidden center">
+        <h2>🎉 おつかれさま！</h2>
+        <p id="review-done-text"></p>
+        <button class="btn" id="review-back-home">ホームへ</button>
+      </div>
+    </section>
+
+    <!-- ===== カード管理 ===== -->
+    <section id="view-cards" class="view">
+      <div class="card-box">
+        <h2>科目</h2>
+        <div class="row">
+          <input type="text" id="new-deck-name" placeholder="例：英単語、日本史">
+          <button class="btn" id="add-deck">追加</button>
         </div>
-        <div class="contents-item">
-          <img src="スクリーンショット 2017-02-20 13.15.14.png">
-          <ul>
-            <li>  <p class="inst">オススメポイント</p></li>
-            <li>  <p class="inst">オススメポイント</p></li>
-            <li>  <p class="inst">オススメポイント</p></li>
-          </ul>
+        <div id="deck-list" class="chips"></div>
+      </div>
+
+      <div class="card-box">
+        <h2 id="card-form-title">カードを追加</h2>
+        <select id="card-deck"></select>
+        <textarea id="card-front" rows="2" placeholder="問題（おもて）"></textarea>
+        <textarea id="card-back" rows="2" placeholder="答え（うら）"></textarea>
+        <div class="row">
+          <button class="btn primary" id="save-card">追加する</button>
+          <button class="btn hidden" id="cancel-edit">キャンセル</button>
         </div>
-        <div class="contents-item">
-          <img src="スクリーンショット 2017-02-20 13.17.18.png">
-          <ul>
-            <li>  <p class="inst">オススメポイント</p></li>
-            <li>  <p class="inst">オススメポイント</p></li>
-            <li>  <p class="inst">オススメポイント</p></li>
-          </ul>
+        <p class="muted">コツ：1枚に1つのことだけ。問題は「〇〇とは？」みたいに思い出す形にすると効果的。</p>
+      </div>
+
+      <div class="card-box">
+        <h2>カード一覧 <span class="muted" id="card-count"></span></h2>
+        <select id="list-deck-filter"></select>
+        <ul id="card-list" class="card-list"></ul>
+      </div>
+    </section>
+
+    <!-- ===== タイマー ===== -->
+    <section id="view-timer" class="view">
+      <div class="timer-box" id="timer-box">
+        <p class="timer-mode" id="timer-mode">集中</p>
+        <p class="timer-time" id="timer-time">25:00</p>
+        <p class="muted" id="timer-count"></p>
+        <div class="row center">
+          <button class="btn primary" id="timer-start">スタート</button>
+          <button class="btn" id="timer-reset">リセット</button>
+          <button class="btn" id="timer-skip">スキップ</button>
         </div>
-
       </div>
-      <div class="ranking">
-        <h3>総合ランキング</h3>
-        <ul>
-          <li>
-            <a href="app_page.html">
-              <div class="ranking-num" id="num01">1</div>
-            <div class="ranking-appicon">
-              <img src="スクリーンショット 2017-02-10 13.57.24.png">
-            </div>
-              <div class="ranking-appinfo">
-              <p>ゲーム</p>
-            </div>
-            </a>
-          </li>
-          <li>
-            <a href="https://www.google.co.jp/">
-              <div class="ranking-num" id="num02">2</div>
-            <div class="ranking-appicon">
-              <img src="スクリーンショット 2017-02-20 13.03.18.png">
-            </div>
-              <div class="ranking-appinfo">
-              <p>恋愛</p>
-            </div>
-            </a>
-          </li>
-          <li>
-            <a href="https://www.google.co.jp/">
-              <div class="ranking-num" id="num03">3</div>
-            <div class="ranking-appicon">
-              <img src="スクリーンショット 2017-02-20 13.17.18.png">
-            </div>
-              <div class="ranking-appinfo">
-              <p>趣味</p>
-            </div>
-            </a>
-          </li>
-          <li>
-            <a href="https://www.google.co.jp/">
-            <div class="ranking-appicon">
-              <img src="スクリーンショット 2017-02-20 13.08.22.png">
-            </div>
-              <div class="ranking-appinfo">
-              <p>SNS</p>
-            </div>
-            </a>
-          </li>
-          <li>
-            <a href="https://www.google.co.jp/">
-            <div class="ranking-appicon">
-              <img src="スクリーンショット 2017-02-20 13.08.22.png">
-            </div>
-              <div class="ranking-appinfo">
-              <p>勉強</p>
-            </div>
-            </a>
-          </li>
-          <li>
-            <a href="https://www.google.co.jp/">
-            <div class="ranking-appicon">
-              <img src="スクリーンショット 2017-02-20 13.13.23.png">
-            </div>
-              <div class="ranking-appinfo">
-              <p>スポーツ・アウトドア</p>
-            </div>
-            </a>
-          </li>
-        </ul>
+      <div class="card-box tip hidden" id="break-tip">
+        <h2>休憩のコツ</h2>
+        <p>スマホやSNSは見ずに、目を閉じてぼーっとするか軽く歩こう。何もしない休憩のほうが、直前に覚えたことが定着しやすいと言われてるよ。</p>
       </div>
-
-    <div class="access_ranking">
-      <h3>アクセスランキング</h3>
-      <ul>
-        <li>
-          <a href="app_page.html">
-            <div class="ranking-num" id="num01">1</div>
-          <div class="access_appicon">
-            <img src="スクリーンショット 2017-02-10 13.57.24.png">
-          </div>
-            <div class="access_appinfo">
-            <p>ゲーム</p>
-          </div>
-          </a>
-        </li>
-        <li>
-          <a href="app_page.html">
-            <div class="ranking-num" id="num02">2</div>
-          <div class="access_appicon">
-            <img src="スクリーンショット 2017-02-20 13.03.18.png">
-          </div>
-            <div class="access_appinfo">
-            <p>ゲーム</p>
-          </div>
-          </a>
-        </li>
-        <li>
-          <a href="https://www.google.co.jp/">
-            <div class="ranking-num" id="num03">3</div>
-          <div class="access_appicon">
-            <img src="スクリーンショット 2017-02-20 13.17.18.png">
-          </div>
-            <div class="access_appinfo">
-            <p>趣味</p>
-          </div>
-          </a>
-        </li>
-        <li>
-          <a href="https://www.google.co.jp/">
-          <div class="access_appicon">
-            <img src="１.jpeg">
-          </div>
-            <div class="access_appinfo">
-            <p>SNS</p>
-          </div>
-          </a>
-        </li>
-        <li>
-          <a href="https://www.google.co.jp/">
-          <div class="access_appicon">
-            <img src="スクリーンショット 2017-02-20 13.08.22.png">
-          </div>
-            <div class="access_appinfo">
-            <p>勉強</p>
-          </div>
-          </a>
-        </li>
-        <li>
-          <a href="https://www.google.co.jp/">
-          <div class="access_appicon">
-            <img src="スクリーンショット 2017-02-20 13.08.22.png">
-          </div>
-            <div class="access_appinfo">
-            <p>スポーツ・アウトドア</p>
-          </div>
-          </a>
-        </li>
-      </ul>
-    </div>
-  </div>
-
-    <div class="pages">
-      <table>
-        <tbody>
-        <tr>
-          <td>1</td>
-          <td>2</td>
-          <td>3</td>
-          <td>4</td>
-          <td>5</td>
-        </tr>
-      </tbody>
-      </table>
-    </div>
-    <div class="footer">
-    <div class="wrap-maps">
-      <div class="map-games">
-      <h4>ゲーム</h4>
-      <ul>
-        <li><a href="category_games_simulation.html">シミュレーション</a></li>
-        <li><a href="category_games_love.html">恋愛</a></li>
-        <li><a href="category_games_rpg.html">RPG</a></li>
-        <li><a href="category_games_sports.html">スポーツ</a></li>
-        <li><a href="category_games_accion.html">アクション</a></li>
-        <li><a href="category_games_table.html">テーブル</a></li>
-        <li><a href="category_games_sound.html">音ゲー</a></li>
-      </ul>
-    </div>
-      <div class="map-love" >
-      <h4>恋愛</h4>
-      <ul>
-        <li><a href="category_love_divination.html">恋愛占い</a></li>
-        <li><a href="category_love_date.html">デート</a></li>
-        <li><a href="category_love_marriage.html">結婚・婚活</a></li>
-        <li><a href="category_love_mathcmakingparty.html">合コン</a></li>
-        <li><a href="category_love_couple.html">カップル</a></li>
-      </ul>
-    </div>
-      <div class="map-hoby">
-        <h4>趣味</h4>
-        <ul>
-          <li><a href="category_hoby_travel.html">旅行</a></li>
-          <li><a href="category_hoby_cars.html">車・バイク</a></li>
-          <li><a href="category_hoby_music.html">音楽</a></li>
-          <li><a href="category_hoby_gamble.html">ギャンブル</a></li>
-          <li><a href="category_hoby_planemilitary.html">飛行機・ミリタリー</a></li>
-        </ul>
+      <div class="card-box">
+        <h2>設定（分）</h2>
+        <div class="settings">
+          <label>集中<input type="number" id="set-focus" min="1" max="120"></label>
+          <label>休憩<input type="number" id="set-break" min="1" max="60"></label>
+          <label>長い休憩<input type="number" id="set-long" min="1" max="60"></label>
+          <label>長い休憩までの回数<input type="number" id="set-every" min="2" max="10"></label>
+        </div>
       </div>
-      <div class="map-health">
-      <h4>医療・健康</h4>
-        <ul>
-          <li><a href="category_health_healthcare.html">ヘルスケア</a></li>
-          <li><a href="category_health_diet.html">ダイエット</a></li>
-          <li></li>
-        </ul>
-      </div>
-      <div class="map-study">
-      <h4>勉強</h4>
-        <ul>
-          <li><a href="category_study_english.html">英語</a></li>
-          <li><a href="category_study_chinese.html">中国語</a></li>
-          <li><a href="category_study_primary.html">小学校の勉強</a></li>
-          <li><a href="category_study_high.html">中・高校の勉強</a></li>
-        </ul>
-      </div>
-      <div class="map-sports">
-      <h4>スポーツ・アウトドア</h4>
-        <ul>
-          <li><a href="category_sports_outdoor.html">アウトドア</a></li>
-          <li><a href="category_sports_training.html">トレーニング</a></li>
-          <li><a href="category_sports_trainingmng.html">トレーニング管理</a></li>
-        </ul>
-      </div>
-      <div class="map-business">
-      <h4>ビジネス</h4>
-        <ul>
-          <li><a href="category_business_namecardmng.html">名刺管理</a></li>
-          <li><a href="category_business_schedule.html">スケジュール帳</a></li>
-          <li><a href="category_business_taskmng.html">タスク管理</a></li>
-        </ul>
-      </div>
-      <div class="map-beauty">
-      <h4>美容</h4>
-        <ul>
-          <li><a href="category_fashion_skincare.html">スキンケア</a></li>
-          <li><a href="category_fashion_hairstyle.html">ヘアスタイル<a/></li>
-          <li><a href="category_fashion_makeup.html">メイクアップ<a/></li>
-        </ul>
-      </div>
-      <div class="map-sns">
-      <h4>SNS・コミュニケーション</h4>
-        <ul>
-          <li><a href="category_sns_facebook.html">Facebook</a></li>
-          <li><a href="category_sns_twitter.html">Twitter</a></li>
-          <li><a href="category_sns_instagram.html">Instagram</a></li>
-        </ul>
-      </div>
-        </ul>
-      </div>
-    </div>
-  </div>
-  <script type="text/javascript" src="jquery-3.1.1.min.js"></script>
-  <script type="text/javascript">
+    </section>
+  </main>
 
-    $(function(){
-
-
-      $('.for_android').click(function(){
-        $(this).css('background-color','red') ;
-        $('.for_iphone').css('background-color','white') ;
-        $('#dl_link').attr('href','https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.DFFOperaOmniaj&hl=ja') ;
-      }) ;
-
-      $('.for_iphone').click(function(){
-        $(this).css('background-color','red') ;
-        $('.for_android').css('background-color','white') ;
-        $('#dl_link').attr('href','https://itunes.apple.com/jp/app/dishidiafainarufantaji-operaomunia/id1117329809?mt=8') ;
-      }) ;
-
-      $("#menu li").hover(function(){
-         $("ul",this).show();
-      },
-      function(){
-         $("ul",this).hide();
-      });
-      // $('.for_iphone').click(function(){
-      //         $(this).css('background','red') ;
-      // }) ;
-
-
-    });
-
-  </script>
-  </body>
-  </html>
+  <script src="js/app.js"></script>
+</body>
+</html>
